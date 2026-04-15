@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Personal Details Form</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="main-container">
+        <div class="form-wrapper">
+            
+            <div class="form-section">
+                <h2>Personal Details</h2>
+                <form id="detailsForm">
+                    <div class="form-row">
+                        <label>Full Name :</label>
+                        <input type="text" id="fullName" required>
+                    </div>
+                    <div class="form-row">
+                        <label>Username :</label>
+                        <input type="text" id="username" required>
+                    </div>
+                    <div class="form-row">
+                        <label>Gender :</label>
+                        <div class="radio-group">
+                            <label><input type="radio" name="gender" value="Female"> Female
+                            <label><input type="radio" name="gender" value="Male"> Male
+                            <label><input type="radio" name="gender" value="Other"> Other
+                        </div>
+                    </div>
+                    <div class="form-row">
+                        <label>Email :</label>
+                        <input type="email" id="email">
+                    </div>
+
+                    <div class=" form-row">
+                        <label>Address :</label>
+                        <input type="text" id="address">
+
+                    </div>
+                    <div class="form-row">
+                        <label>Country :</label>
+                        <input type="text" id="country">
+                    </div>
+                    <div class="form-row">
+                        <label>Mobile No :</label>
+                        <input type="tel" id="mobile">
+                    </div>
+                    <div class="form-row">
+                        <label>ID Type :</label>
+                        <select id="idType">
+                            <option value="Aadhar">Aadhar</option>
+                            <option value="PAN">PAN</option>
+                        </select>
+                    </div>
+                    <div class="form-row">
+                        <label>ID Number :</label>
+                        <input type="text" id="idNumber">
+                    </div>
+
+                    <div class="button-row">
+                        <button type="submit" class="btn-submit">Submit</button>
+                        <button type="button" class="btn-back" onclick="goBack()">Back</button>
+                    </div>
+                </form>
+            </div>
+
+            <div class="image-section">
+                <img src="/bg.JPEG" alt="image">
+            </div>
+    <script src="script.js"></script>
+</body>
+</html>
